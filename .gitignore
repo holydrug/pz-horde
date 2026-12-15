@@ -1,0 +1,6 @@
+build/
+dist/
+*.jar
+*.zip
+*.log
+.DS_Store
